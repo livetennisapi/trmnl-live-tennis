@@ -50,7 +50,7 @@ fits inside the free tier's **100 requests/day** (the free tier also allows
   5-minute polling is ~288. For that you need a paid tier —
   [pricing](https://livetennisapi.com/#pricing).
 - Historical results, H2H, match statistics and odds are separate paid
-  endpoints (BASIC/PRO/ULTRA) and are deliberately not used by this plugin.
+  endpoints (BASIC and ULTRA) and are deliberately not used by this plugin.
 - If you run other things on the same free key, remember this plugin is
   already spending ~96 of your 100 daily requests.
 
